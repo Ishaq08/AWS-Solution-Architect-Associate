@@ -54,10 +54,9 @@ Behind the scenes the cloud is a set of **globally distributed, independent data
 ## 5. Cloud in everyday life
 
 - **Gmail and Google Docs:** you open them in a browser, install nothing, and updates arrive automatically (from your slides)
-- *Added by me:* streaming music or video, online backups of your phone photos, and online banking apps also run on cloud infrastructure
+-   streaming music or video, online backups of your phone photos, and online banking apps also run on cloud infrastructure
 
 ## 6. A simple analogy
-*(Added by me, not from your slides.)*
 
 **Electricity from the grid.** You don't build a power plant to turn on a light. You plug in, use what you need, and pay for what you used. Cloud works the same way for computing: you use IT resources on demand and pay for usage.
 
