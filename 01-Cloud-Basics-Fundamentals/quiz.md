@@ -4,7 +4,7 @@ Click an answer to see if it is correct. 20 questions, covering all 6 topics.
 
 **How to use it:** read the question, pick an option, and click it to reveal the result. Keep a tally on paper, then check your score at the bottom.
 
-> Works on GitHub. The click-to-reveal feature needs a viewer that supports HTML `<details>` tags.
+
 
 ---
 
