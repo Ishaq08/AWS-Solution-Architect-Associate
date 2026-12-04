@@ -34,7 +34,7 @@ flowchart LR
 ```
 
 ## 4. Multicloud
-*(The slides for this section are blank, so this is from general knowledge.)* Using services from **two or more public cloud providers** at the same time.
+ Using services from **two or more public cloud providers** at the same time.
 - **Useful because:** avoids vendor lock-in, lets you pick the best service from each, improves resilience.
 - **Trade-offs:** more complexity, more tools and skills, harder cost and security management.
 - *Example:* main app on AWS, analytics on Google Cloud, Office-integrated tools on Azure.
