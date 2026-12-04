@@ -9,14 +9,14 @@ Rent core IT resources: **virtual machines, storage and networking**. You manage
 - **You manage:** OS, software updates, app deployment, data backup
 - **Why use it:** scalable, cost-effective, fully customizable, fast to deploy
 - **Example:** a startup rents virtual servers, installs the OS, sets up the database and deploys its app
-- **AWS example:** Amazon EC2 *(general knowledge, not from the slides)*
+- **AWS example:** Amazon EC2 
 
 ## 2. PaaS - Platform as a Service
 A **ready-made platform to build and run applications**. No server, OS or hardware management. You focus on code.
 - **You manage:** your application and data
 - **Why use it:** faster development, no server management, auto-scaling, cost-efficient
 - **Example:** a developer builds a mobile app with built-in tools and a cloud database, ignoring servers and OS updates
-- **AWS example:** AWS Elastic Beanstalk *(general knowledge)*
+- **AWS example:** AWS Elastic Beanstalk
 
 ## 3. SaaS - Software as a Service
 **Ready-made software used over the internet.** Nothing to install or update.
