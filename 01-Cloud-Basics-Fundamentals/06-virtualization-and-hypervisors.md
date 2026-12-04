@@ -12,7 +12,7 @@ The problem was **server sizing**: working out how much resource a server needs 
 
 ![Before and after virtualization](images/virtualization-before-after.svg)
 
-*(The 15% and 70% figures in the picture are illustrative, not from the slides.)*
+
 
 ## What is a hypervisor?
 
@@ -55,7 +55,7 @@ A **server** provides services and resources to clients over a network. It is al
 - **Server OS:** Linux (Ubuntu Server, CentOS), Windows Server (2016/2019/2022)
 
 ## Connection to AWS
-*(General knowledge, not from the slides.)* An **EC2 instance** is a VM. AWS runs a Type-1 hypervisor on its physical servers and carves them into VMs for customers, which is why IaaS exists.
+An **EC2 instance** is a VM. AWS runs a Type-1 hypervisor on its physical servers and carves them into VMs for customers, which is why IaaS exists.
 
 ## Summary
 
