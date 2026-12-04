@@ -18,7 +18,6 @@
 - **Pay-as-you-go pricing:** pay only for what you use
 
 ## How this maps to AWS
-*(From the AWS curriculum and general knowledge, not the infrastructure notes.)*
 
 | Concept | AWS term | Meaning |
 |---|---|---|
