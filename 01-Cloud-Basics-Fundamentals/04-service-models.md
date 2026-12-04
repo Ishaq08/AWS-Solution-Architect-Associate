@@ -38,7 +38,6 @@ A **ready-made platform to build and run applications**. No server, OS or hardwa
 | Operating system | You | Provider | Provider |
 | Virtualization, servers, storage, networking | Provider | Provider | Provider |
 
-*(Slide 18 of the source deck had no text, so this is the standard layout.)*
 
 ## Cost and ownership
 
