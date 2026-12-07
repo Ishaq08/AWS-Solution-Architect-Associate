@@ -20,7 +20,7 @@ An **IAM policy** is a **JSON document** that **allows or denies** permissions t
 | **Resource** | Which resource it applies to (an ARN) |
 | **Condition** *(optional)* | When the rule applies, e.g. only for resources with a certain tag |
 
-## Example from your slides
+## Example
 
 A coffee shop owner hires a cashier who only needs to view receipts stored in one S3 bucket, `AWSDOC-EXAMPLE-BUCKET`:
 
@@ -67,7 +67,7 @@ Give users **only the permissions they need to do their job, and nothing more.**
 | **4. Resource-based** | You | A **resource** (not an identity) | n/a | S3 bucket policy, SNS, SQS, Lambda |
 
 ## How AWS decides: allow or deny
-*(Added by me.)*
+
 
 ![How AWS decides allow or deny](images/iam-policy-evaluation.svg)
 
@@ -83,7 +83,7 @@ A **permission boundary** is an advanced feature that sets the **maximum permiss
 
 You will build one in [Lab 02 - EC2 Permission Boundary](labs/lab-02-ec2-permission-boundary.md).
 
-## Common AWS managed policies in your labs
+## Common AWS managed policies in labs
 
 | Policy | Gives |
 |---|---|
