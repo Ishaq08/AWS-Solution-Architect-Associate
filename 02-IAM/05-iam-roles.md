@@ -21,7 +21,7 @@ An **IAM role** is an identity with specific permissions that **trusted entities
 
 > **Best practice:** use roles when access should be **temporary**, not long-term.
 
-## The coffee shop scenario (from your slides)
+## The coffee shop scenario 
 
 An employee rotates between workstations: register, inventory system, online orders. They don't keep access to every station at once. When they move, they **give up previous access and gain new access**.
 
@@ -53,7 +53,7 @@ Roles work the same way. When someone **assumes a new role, they lose their prev
 | **Trust policy** | *Who* can assume this role? | "Account-1 may assume it" |
 | **Permissions policy** | *What* can the role do once assumed? | "Read S3" |
 
-You will write both in [Lab 03 - Cross-Account S3 Access](labs/lab-03-cross-account-s3-sts.md).
+write both in [Lab 03 - Cross-Account S3 Access](labs/lab-03-cross-account-s3-sts.md).
 
 ## Users vs roles 
 
