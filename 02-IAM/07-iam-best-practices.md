@@ -1,7 +1,5 @@
 # 07 - IAM Best Practices
 
-Everything recommended in your slides and lab sheet, in one checklist.
-
 ## Secure your AWS account (Lab 01, Part 1)
 
 | # | Practice | Why |
@@ -23,7 +21,7 @@ Everything recommended in your slides and lab sheet, in one checklist.
 | Password history | 3 (cannot reuse the last 3 passwords) |
 | Password age | 45 days (password expires) |
 
-## From the slides
+## Notes
 
 - Do **not** use the root user for daily tasks
 - Create **one IAM user per person**
@@ -32,7 +30,7 @@ Everything recommended in your slides and lab sheet, in one checklist.
 - Follow **least privilege**
 - Use **roles** for temporary access and AWS services
 
-## Added by me
+## Notes
 
 - **Never put access keys in code, screenshots or GitHub.** This matters for your repo.
 - **Use roles instead of access keys** for EC2, Lambda and other services.
