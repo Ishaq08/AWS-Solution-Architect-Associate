@@ -4,8 +4,6 @@ Click an answer to see if it is correct. Covers all 7 IAM topics and the 3 labs.
 
 **How to use it:** read the question, pick an option, and click it to reveal the result. Keep a tally, then check your score at the bottom.
 
-> The click-to-reveal feature works on GitHub (it uses HTML `<details>` tags).
-
 ---
 
 ## 01 - What is IAM
