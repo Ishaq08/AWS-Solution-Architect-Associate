@@ -11,7 +11,7 @@ An **IAM group** is a **collection of IAM users**. Permissions are assigned to t
 - A user can belong to **multiple groups**
 - **Groups cannot contain other groups**, only users
 
-## The coffee shop example (from your slides)
+## The coffee shop example
 
 - Instead of giving each cashier permissions one by one, the owner creates a **Cashiers** group
 - All cashier users are added to it and **automatically get cashier permissions**
@@ -24,7 +24,7 @@ An **IAM group** is a **collection of IAM users**. Permissions are assigned to t
 | Create **Admin Group** with the AdministratorAccess policy, add user1 and user6 | Users in the group get admin privileges across the account |
 | Create **EC2ReadersGroup** with AmazonEC2ReadOnlyAccess | Group-based permissions in the cross-account lab |
 
-## Group vs attaching to each user *(added by me)*
+## Group vs attaching to each user
 
 | | Policy on each user | Policy on a group |
 |---|---|---|
