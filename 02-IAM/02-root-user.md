@@ -12,7 +12,7 @@ When you create an AWS account, the **first identity is the Root User**.
 |---|---|
 | **Do not use the root user for daily tasks** | If its credentials are stolen, the whole account is compromised |
 | **Use it only for limited account-level tasks** | See the list below |
-| **Turn on MFA for the root user** *(added by me)* | Adds a second proof of identity. This is Step 1 of [Lab 01](labs/lab-01-secure-account-and-users.md) |
+| **Turn on MFA for the root user** | Adds a second proof of identity. This is Step 1 of [Lab 01](labs/lab-01-secure-account-and-users.md) |
 | **Do not create access keys for root** | Keys for an all-powerful account are a big risk |
 
 ## Tasks that need the root user (from your slides)
