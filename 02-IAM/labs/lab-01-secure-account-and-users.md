@@ -21,7 +21,7 @@
 4. Choose **Authenticator app**, scan the QR code with an app such as Google Authenticator or Microsoft Authenticator, and enter two consecutive codes.
 5. Confirm that the MFA device is listed.
 
-📸 **Shot 1:** Security credentials page showing the MFA device is assigned.
+![MFA Enabled](../screenshots/lab-01/01-root-mfa-enabled.png)
 
 ### Task 1.2 - Create the password policy
 
