@@ -37,7 +37,7 @@ Go to **IAM > Account settings > Password policy > Edit > Custom**, then set:
 | Prevent password reuse (history) | 3 |
 | Password expiration (age) | 45 days |
 
-📸 **Shot 2:** the saved password policy page.
+(../screenshots/lab-01/01-root-mfa-enabled.png)
 
 ---
 
